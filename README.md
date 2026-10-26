@@ -22,8 +22,8 @@ I am an undergraduate student at the University of Kelaniya studying Electronics
 <p align="left">
   <img src="https://img.shields.io/badge/Altium%20Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white" alt="Altium Designer" />
   <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/EasyEDA-1769FF?style=for-the-badge&logo=easyeda&logoColor=white" alt="EasyEDA" />
-  <img src="https://img.shields.io/badge/Proteus-1E8CBE?style=for-the-badge&logo=proteus&logoColor=white" alt="Proteus" />
+  <!-- <img src="https://img.shields.io/badge/EasyEDA-1769FF?style=for-the-badge&logo=easyeda&logoColor=white" alt="EasyEDA" />
+  <img src="https://img.shields.io/badge/Proteus-1E8CBE?style=for-the-badge&logo=proteus&logoColor=white" alt="Proteus" /> -->
 </p>
 
 ### 🛠️ Tech Stack
