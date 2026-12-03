@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-I am an undergraduate student at the University of Kelaniya studying Electronics and Computer Science. My interests include embedded systems, electronics, and software development, with a focus on building systems that integrate hardware and software. I have worked on projects involving microcontrollers, automation systems, GUI applications, and web technologies. My technical experience includes Python, C/C++, Java, React, and system design, with hands-on exposure to real-time data acquisition, control systems, and user-oriented interfaces. I am motivated by practical problem-solving and continuously developing my skills through projects and research.
+I am a graduate student at the University of Kelaniya studying Electronics and Computer Science. My interests include embedded systems, electronics, and software development, with a focus on building systems that integrate hardware and software. I have worked on projects involving microcontrollers, automation systems, GUI applications, and web technologies. My technical experience includes Python, C/C++, Java, React, and system design, with hands-on exposure to real-time data acquisition, control systems, and user-oriented interfaces. I am motivated by practical problem-solving and continuously developing my skills through projects and research.
 
 🌱 &nbsp;I'm currently learning **Multilayer PCB Designing & Modern Graphical User Interface Development.**  
 👯 &nbsp;I'm looking to collaborate on **Open to collaboration on embedded systems, PCB/circuit design, GUI development, and web-based projects.**  
